@@ -1,0 +1,1 @@
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/libmemeotc_platform.rlib: /mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/programs/memeotc-platform/src/lib.rs

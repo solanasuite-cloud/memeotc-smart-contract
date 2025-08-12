@@ -1,0 +1,9 @@
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/libspl_associated_token_account_client-6dc9d43f29a2f1b5.rmeta: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/lib.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/address.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/libspl_associated_token_account_client-6dc9d43f29a2f1b5.rlib: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/lib.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/address.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/spl_associated_token_account_client-6dc9d43f29a2f1b5.d: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/lib.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/address.rs /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/instruction.rs
+
+/home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/lib.rs:
+/home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/address.rs:
+/home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/spl-associated-token-account-client-2.0.0/src/instruction.rs:

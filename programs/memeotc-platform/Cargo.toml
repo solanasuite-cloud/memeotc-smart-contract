@@ -1,0 +1,21 @@
+[package]
+name = "memeotc-platform"
+version = "0.1.0"
+description = "Solana memecoin OTC trading platform"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "memeotc_platform"
+
+[dependencies]
+anchor-lang = { version = "0.31.1", features = ["init-if-needed"] }
+anchor-spl = "0.31.1"
+
+[features]
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+default = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]

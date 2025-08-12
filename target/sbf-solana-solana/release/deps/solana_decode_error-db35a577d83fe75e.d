@@ -1,0 +1,7 @@
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/libsolana_decode_error-db35a577d83fe75e.rmeta: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-decode-error-2.3.0/src/lib.rs
+
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/libsolana_decode_error-db35a577d83fe75e.rlib: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-decode-error-2.3.0/src/lib.rs
+
+/mnt/c/Users/Shivam/Desktop/memeotc/memeotc-platform/target/sbf-solana-solana/release/deps/solana_decode_error-db35a577d83fe75e.d: /home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-decode-error-2.3.0/src/lib.rs
+
+/home/pixel/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-decode-error-2.3.0/src/lib.rs:
